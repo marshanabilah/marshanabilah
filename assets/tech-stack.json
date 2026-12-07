@@ -1,11 +1,11 @@
 {
   "repositoryCount": 25,
-  "totalBytes": 6659305,
+  "totalBytes": 6644214,
   "languages": [
     {
       "name": "Jupyter Notebook",
       "bytes": 3802691,
-      "percentage": 57.1,
+      "percentage": 57.2,
       "repositories": [
         {
           "name": "kaggle",
@@ -23,8 +23,8 @@
     },
     {
       "name": "Python",
-      "bytes": 1883489,
-      "percentage": 28.3,
+      "bytes": 1868679,
+      "percentage": 28.1,
       "repositories": [
         {
           "name": "cross-lingual-evaluation",
@@ -140,7 +140,7 @@
     {
       "name": "HTML",
       "bytes": 89825,
-      "percentage": 1.3,
+      "percentage": 1.4,
       "repositories": [
         {
           "name": "Kuis2",
